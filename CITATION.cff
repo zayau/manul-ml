@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "manul-ml: Soum-level dzud risk forecasting model for Mongolia"
+message: "If you use this software or the pre-trained models in your work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Sainbayar
+    given-names: Batzaya
+repository-code: "https://github.com/zayau/manul-ml"
+url: "https://github.com/zayau/manul-ml"
+license: MIT
+version: "0.1.0"
+date-released: "2026-12-14"
+keywords:
+  - mongolia
+  - dzud
+  - climate-risk
+  - forecasting
+  - machine-learning
+  - humanitarian
