@@ -1,0 +1,18 @@
+# Python & tooling
+.venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Local environment & OS
+.env
+.DS_Store
+
+# Raw and rebuilt local datasets (see data/README.md to reproduce)
+data/raw/
+data/processed/

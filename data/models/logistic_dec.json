@@ -1,0 +1,19 @@
+{
+  "issue": "dec",
+  "label": "dzud",
+  "features": [
+    "summer_temp_c",
+    "summer_rain_pct_normal",
+    "ndvi_pct_normal",
+    "herd_pct_10yr_mean",
+    "herd_su_per_km2",
+    "autumn_snow_cover_anom",
+    "zone"
+  ],
+  "first_winter": 1982,
+  "last_winter": 2025,
+  "rows": 14342,
+  "dzud_share": 0.1203,
+  "sklearn": "1.9.1",
+  "trained_at": "2026-12-03T07:28:57+00:00"
+}

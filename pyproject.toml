@@ -1,0 +1,35 @@
+[project]
+name = "manul-ml"
+version = "0.1.0"
+description = "Manul soum dzud risk model and backtest"
+requires-python = ">=3.14"
+dependencies = [
+  "pandas>=3.1.1",
+  "numpy>=2.5.5",
+  "scikit-learn>=1.9.1",
+  "pyarrow>=26.0.1",
+  "geopandas>=1.2.0",
+  "shapely>=2.2.0",
+  "matplotlib>=3.11.2",
+  "certifi>=2026.11.20",
+  "joblib>=1.6.0",
+]
+
+[project.optional-dependencies]
+weather = [
+    "earthengine-api>=1.7.53",
+]
+
+[dependency-groups]
+dev = ["pytest>=9.2.0", "jupyterlab>=4.6.6", "ruff>=0.17.6"]
+
+[build-system]
+requires = ["hatchling>=1.33.0"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/manul_ml"]
+
+[tool.ruff]
+# Keep first-party import sorting consistent across editors and CLI.
+src = ["src"]
